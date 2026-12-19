@@ -38,4 +38,4 @@ If this policy changes, we will update this page and the date above.
 
 ## Contact
 
-Questions? Contact us through the support link on the app's App Store page.
+Questions? Email al3omaani@gmail.com or see https://haithamalmaamari.github.io/app-legal/support
