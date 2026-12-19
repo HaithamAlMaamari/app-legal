@@ -19,3 +19,11 @@ We usually reply within 2 business days.
 - **Cancel a subscription:** open Settings on your iPhone, tap your name, then Subscriptions, then Study Grid.
 - **Restore a purchase:** in the app, go to Settings and tap Restore purchases.
 - **Delete your data:** in the app, go to Settings and tap "Erase all data and start over". All data is stored only on your iPhone.
+
+## Night Replay
+
+- [Privacy Policy](night-replay/privacy) · [Terms of Use](night-replay/terms)
+- **Cancel a subscription:** open Settings on your iPhone, tap your name, then Subscriptions, then Night Replay.
+- **Restore a purchase:** in the app, go to Settings and tap Restore purchases.
+- **Delete your recordings:** in the app, go to Settings and tap "Delete all nights and recordings". Recordings are stored only on your iPhone.
+- **Nothing was recorded:** keep the app's night screen open or lock the phone (don't swipe the app away), keep the phone plugged in, and try a higher sensitivity in Settings.
