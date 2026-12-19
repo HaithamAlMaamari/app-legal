@@ -4,7 +4,7 @@ Sugar Free is licensed to you under Apple's Standard Licensed Application End Us
 
 ## Subscriptions
 
-- Sugar Free Pro is offered as an auto-renewing subscription (weekly or yearly). Prices are shown in the app before purchase.
+- Sugar Free Pro is offered as an auto-renewing subscription (monthly or yearly). Prices are shown in the app before purchase.
 - Payment is charged to your Apple ID at confirmation of purchase.
 - If a free trial is offered, any unused part of it ends when you buy a subscription.
 - Subscriptions renew automatically unless turned off at least 24 hours before the end of the current period.
