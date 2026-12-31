@@ -6,7 +6,7 @@ ChitCat ("the app") is made by Haitham Al Maamari. This policy explains what hap
 
 ## The short version
 
-ChitCat does not collect, store or share any personal data. There is no account, no server for your data, no advertising and no tracking. Your recordings never leave your iPhone and are not kept.
+ChitCat does not collect or share any personal data. Your chats and settings are saved only on your iPhone. There is no account, no server for your data, no advertising and no tracking. Your recordings never leave your iPhone and are not kept.
 
 ## Microphone and recordings
 
