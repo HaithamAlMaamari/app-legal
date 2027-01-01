@@ -33,3 +33,10 @@ We usually reply within 2 business days.
 - [Privacy Policy](chitcat/privacy)
 - **Restore a purchase:** in the app, go to Settings and tap Restore purchase.
 - **Delete your chats:** in the app, go to Settings and tap "Delete all chats". Chats are stored only on your iPhone, as words. Recordings are never kept.
+
+## Lost & Clawed
+
+- [Privacy Policy](lost-and-clawed/privacy)
+- **Restore a purchase:** swipe to your purse, scroll to the coin shop and tap Restore purchases. This brings back the bigger purse and special claws. Coins you bought come back with your iCloud copy.
+- **Move to a new iPhone:** sign in to the same Apple Account with iCloud turned on, then install the game. Your toys and coins follow shortly after you open it.
+- **Turn off sounds or notifications:** tap the gear at the top of the machine.
